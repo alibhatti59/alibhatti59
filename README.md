@@ -50,12 +50,13 @@ My current focus is **AI Automation**, where I am developing expertise in **Pyth
 ### Tools & Technologies
 
 * Git & GitHub
-* Postman
 * Visual Studio Code
 * Visual Studio
 * MongoDB
 * Figma
 * Canva
+* n8n, Make, Zapier, Vapi
+* GoHighLevel
 
 ---
 
