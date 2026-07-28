@@ -1,8 +1,8 @@
 # Hi, I'm Ali Hassnain Bhatti 👋
 
-## AI Automation Enthusiast | Python | APIs | n8n | Web & WordPress Developer
+## AI Automation Enthusiast | Python Developer | APIs | CRM | n8n, Make, Zapier | Web & WordPress Developer
 
-I am a Computer Science student at the **University of Engineering & Technology (UET), Lahore**, passionate about building intelligent automation solutions that solve real-world problems.
+I am a Computer Science student, passionate about building intelligent automation solutions that solve real-world problems.
 
 My current focus is **AI Automation**, where I am developing expertise in **Python, REST APIs, workflow automation, prompt engineering, and AI-powered applications**. Alongside this journey, I continue to expand my experience in web development and modern software engineering practices.
 
