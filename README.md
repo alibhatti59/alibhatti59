@@ -99,9 +99,6 @@ My current focus is **AI Automation**, where I am developing expertise in **Pyth
 **LinkedIn:**
 🔗 [www.linkedin.com/in/ali-hassnain-bhatti-1a0506312](http://www.linkedin.com/in/ali-hassnain-bhatti-1a0506312)
 
-**YouTube:**
-📺 [youtube.com/@smartuse_tech_byali](https://www.youtube.com/@SmartUse_Tech_byAli)
-
 **Email:**
 📧 [thealibhatti.dev@gmail.com](mailto:thealibhatti.dev@gmail.com)
 
