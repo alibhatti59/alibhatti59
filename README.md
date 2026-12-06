@@ -4,7 +4,7 @@
 
 I help agencies and service businesses eliminate repetitive manual work with 24/7 systems built on GoHighLevel, HubSpot, n8n, Make, Zapier and Voice AI using Vapi and Retell AI.
 
-📍 Lahore, Pakistan | 🌍 Working remotely International clients
+📍 Lahore, Pakistan | 🌍 Working remotely with International clients
 
 ---
 
